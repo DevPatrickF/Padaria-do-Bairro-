@@ -1,0 +1,539 @@
+/* ------------------ ESTILO GERAL DA PÁGINA ------------------ */
+
+body{
+  font-family: Arial, sans-serif; /* Define a fonte padrão do texto para Arial, ou Sans-serif como alternativa */
+  padding: 20px; /* Espaço interno de 20px ao redor do conteúdo do body */
+  background-color: #fff8f0; /* Cor de fundo levemente off-white */
+  color: #4b3b3b; /* Cor padrão do texto, um tom de marrom acinzentado */
+  
+}
+
+
+header {
+  background-color: #c94f4f; /* Cor de fundo vermelha suave para o cabeçalho */
+  color: white; /* Cor do texto no cabeçalho */
+  padding: 10px; /* Espaço interno de 10px no cabeçalho */
+  margin-bottom: 20px; /* Espaço de 20px abaixo do cabeçalho */
+  position: static;  /*aula 16 */
+  width: 100%;     /*aula 16*/
+  
+  
+}
+
+nav ul {
+  list-style: none; /* Remove os marcadores da lista */
+  padding: 0; /* Remove o espaço interno padrão da lista */
+  display: flex;
+ 
+  justify-content: center;
+  gap: 15px; /* Espaço de 15px entre cada item */
+  text-align: center;
+}
+nav ul:hover{
+  transform: scale(1.1);
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* Fonte do título H1 */
+    font-style: italic; /* Texto em itálico */
+    text-align: center; /* Centraliza o título */
+}
+
+nav a {
+  color: white; /* Links brancos no menu */
+  text-decoration: none; /* Remove o sublinhado */
+  /* opacity: 0.8; 
+  transition: opacity 0,2s;     quase nao se usa.*/ /* Comentado: deixaria link semi-transparente e com transição */
+}
+
+h2 {
+  color: #7c5e5e; /* Cor de títulos H2, um marrom claro */
+}
+
+table {
+  width: 100%; /* Faz a tabela ocupar toda a largura disponível */
+  border: 2px solid #ccc;
+  
+}
+
+th, td {
+  border: 2px solid #ccc; /* Borda fina cinza clara */
+  padding: 7px; /* Espaço interno nas células */
+  text-align: left; /* Alinha texto à esquerda */
+  
+}
+
+/* preço e produto */
+thead {
+  background-color: #c94f4f; /* Fundo vermelho para o cabeçalho da tabela */
+  color: white; /* Texto branco */
+}
+
+img {
+    width: 120px; /* Largura fixa de 120px */
+    height: 100px; /* Altura fixa de 100px */
+    margin-right: 10px; /* Espaço à direita da imagem */
+    border-radius: 5px; /* Cantos levemente arredondados */
+    margin-bottom: 20px; /* Espaço abaixo da imagem */
+}
+
+footer {
+  background-color: #c94f4f; /* Fundo vermelho para o rodapé */
+  color: white; /* Texto branco */
+  padding: 10px; /* Espaço interno */
+  text-align: center; /* Texto centralizado */
+}
+
+/* quase nao se usa */
+input:focus{
+  outline: invert; /* Muda a borda padrão quando o campo está em foco (não é muito usado) */
+  border-color: #0077cc; /* Muda a cor da borda para azul ao focar */
+  box-shadow: 8px rgba(255,140,0,0.5); /* Efeito de sombra laranja translúcida */
+}
+
+/* ------------------ FORMULÁRIOS ------------------ */
+
+h1 {
+  color: #333; /* Cor escura para o título H1 (sobrescreve o anterior) */
+  text-align: center; /* Centraliza o texto */
+}
+
+form {
+  max-width: 500px; /* Largura máxima de 500px */
+  margin: auto;  /* Centraliza o formulário horizontalmente */
+  padding: 20px; /* Espaço interno */
+  background-color: #fff; /* Fundo branco */
+  border: 1px solid #ddd; /* Borda cinza clara */
+  border-radius: 8px; /* Cantos arredondados */
+   
+}
+
+.detalhes-pedidos {
+  display: flex;
+  justify-content: center;       /*parte do formulario pedidos especiais (detalhes de pedido) deixar um do lado do outro */
+        /*pois ficou desalinhado um embaixo do outro */
+  gap: 10px;
+}
+
+.tamanho-pedido {
+  display: flex;                                 /*pedidos do form de pedidos, peq, med e grande */
+  justify-content:space-between;
+ 
+}
+
+.avaliacao {
+  display: flex;                           /*avaliacao do feedback*/
+  justify-content: center; 
+}
+
+.termos {
+  display: flex;
+  justify-content: center;
+}
+
+fieldset {
+  border: 3px solid #ccc; /* Borda cinza clara */
+  border-radius: 5px; /* Cantos levemente arredondados */
+}
+
+legend {
+  font-weight: bold; /* Texto em negrito */
+  font-size: 1.1em; /* Tamanho da fonte ligeiramente maior */
+  color: #555; /* Cor cinza médio */
+  padding: 5px; /* Espaço interno */
+}
+
+label {
+  display: block; /* Faz cada label ocupar uma linha inteira */
+  margin-top: 10px; /* Espaço acima */
+  margin-bottom: 5px; /* Espaço abaixo */
+  font-weight: bold; /* Texto em negrito  usar so essa e a debaixo na aula t4 noite*/
+  color: #333; /* Cor escura */
+}
+
+input,
+textarea {
+  width: 100%; /* Ocupam toda a largura disponível */
+  padding: 8px; /* Espaço interno */
+  border: 1px solid #aaa; /* Borda cinza */
+  border-radius: 4px; /* Cantos arredondados */
+  box-sizing: border-box; /* Inclui padding e borda no cálculo de largura */
+  margin-bottom: 10px; /* Espaço abaixo */
+}
+
+button {
+  display: block; /* Ocupa toda a largura */
+  width: 100%; /* Botão com largura total */
+  margin-top: 15px; /* Espaço acima */
+  padding: 10px; /* Espaço interno */
+  background-color: #0077cc; /* Fundo azul */
+  color: white; /* Texto branco */
+  border: none; /* Sem borda */
+  border-radius: 5px; /* Cantos arredondados */
+  font-size: 1em; /* Tamanho da fonte padrão */
+  cursor: pointer; /* Mostra ícone de mão ao passar o mouse */
+}
+
+button {
+  transform: translateY(7px); /* Move o botão 7px para baixo */
+}
+
+button:hover{
+    background-color: green; /* Muda a cor para verde ao passar o mouse */
+}
+
+/* ------------------ GALERIA DE IMAGENS ------------------ */
+
+.galeria {
+  width: 150px; /* Largura fixa */
+  border-radius: 8px; /* Cantos arredondados */
+  transition: transform 0.3s ease; /* Transição suave para efeito */
+}
+.galeria:hover {
+  transform: scale(1.2); /* Aumenta 10% a imagem ao passar o mouse */
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+
+
+/*aula 16(botao wpp, botao voltar ao topo.)*/
+
+.btn-whatsapp {
+ width: 80px;
+ height: 60px;
+ position: fixed;
+ bottom: 20px;
+ right: 10px;
+ 
+  
+  
+}
+
+.btn-whatsapp img {
+  width: 100%;   /* ocupa todo o espaço do botão */
+  height: 100%;
+  
+}
+
+.btn-whatsapp:hover {
+  transform: scale(1.1);
+}
+
+
+#btnTopo {
+  padding: 15px;
+  background-color: #c94f4f;
+  color: white;
+  width: 130px;
+  border-radius: 30px;
+}
+
+#btnTopo:hover {
+  transform: scale(1.0);
+  background-color: green;
+}
+
+
+/*responsividade */
+@media (max-width: 600px) {
+  #btnTopo {
+    bottom: 20px;
+    right: 20px;
+    font-size: 14px;
+    padding: 8px 12px;
+  };
+}
+  
+
+
+/* botando o hover nos navs */
+#cont:hover {
+  transform: scale(1.1);
+  background-color: #4b3b3b;
+}
+
+
+
+
+
+
+
+/*aula 16, adc receita com relative e absolute */
+
+.caixa-pai {
+  position: relative;
+  left: 75%;
+  bottom: 200px;   /* Define referência para elementos absolutos dentro dele */
+  height: 200px;   
+  width: 280px;     /* Altura fictícia só para exemplo */
+  background: #fdf5e6;  /* Fundo claro */
+  border: 2px solid #ccc;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+
+.caixa-filho {
+  position: absolute;    /* Agora ela se move em relação ao container */
+  top: 10px;             /* Distância do topo */
+  right: 10px;           /* Distância da direita */
+  background: #ffebcd;   /* Fundo estilo padaria */
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+
+h3 {
+  
+  font-size: 19px;
+  color: #8b4513; /* marrom pão */
+}
+
+
+
+/* AULA 18 FLEXBOX */
+
+
+.depoimentos {
+  background: #fdf2e0;
+  padding: 20px;
+  border-radius: 10px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap; /* Quebra em telas menores */
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 250px;
+  text-align: center;
+  font-style: italic;
+  
+}
+.card:hover {
+  transform: scale(1.05);
+  background: #fff8f0;
+  cursor: pointer;
+}
+
+.stars {
+  color: #ffd700;
+  font-size: 20px;
+}
+
+
+/* AULA 18, ADC GRID A IMAGENS */
+
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(200px, 1fr)); 
+  gap: 20px; /* Espaço entre as imagens */
+}
+
+/* repeat() é uma função do CSS que repete um padrão de colunas ou linhas.
+Sintaxe: repeat(n, valor)
+n → número de vezes que você quer repetir (pode ser um número ou auto-fit/auto-fill).
+valor → tamanho da coluna ou linha que será repetida.
+No seu caso:
+auto-fit → diz ao grid para criar automaticamente colunas suficientes para caber no container, ajustando conforme o tamanho da tela.minmax(200px, 1fr)
+ → cada coluna terá no mínimo 200px e, se houver espaço extra, ela cresce até preencher igualmente o espaço disponível.
+Então, resumindo: o repeat(auto-fit, minmax(200px, 1fr)) faz o grid adaptar o número de colunas automaticamente e garante que cada imagem tenha no mínimo 200px e se ajuste
+ ao espaço restante. */
+
+.grid-galeria img {
+  width: 80%;
+  height: 80%;
+  border-radius: 8px;
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+
+
+
+
+/*OUTRO JEITO QUE PODERIA SER FEITO OS PRODUTOS COM GRID */
+
+.galeria-produtos {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(200px, 1fr));
+  gap: 15px;
+  
+}
+.item {
+  background: #fef5e7;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+ 
+  margin: 50px;
+}
+.item:hover {
+  transform: scale(1.05);
+  background: #f9e79f;
+  cursor: pointer;
+}
+
+
+
+
+
+
+/* slide  45 */
+
+/*
+@media (max-width: 600px) {
+  body{
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  body{
+    display: flex;
+  }
+}
+  */
+
+
+ /*AULA 22 RESPONSIVIDADE */
+
+
+  /* Layout padrão → mobile (celulares menores) 
+   Aqui ficam os estilos básicos. */
+
+/* Quando a tela for de pelo menos 768px (ex.: tablets), 
+   aplica os estilos abaixo */
+  
+  /*O que são Breakpoints?
+São os pontos de corte onde o layout do site muda dependendo do tamanho da tela.
+Exemplo: no celular o menu vira hambúrguer, no tablet aparecem duas colunas, no desktop aparecem três.
+O que são Media Queries?
+São condições no CSS que dizem:
+ “SE a tela tiver tal tamanho, ENTÃO aplique estes estilos”.*/
+
+@media (min-width: 600px) {
+  body {
+   margin: 0; /*remove qualquer margem padrao do navegador*/
+    padding: 10px; /* define um espaço interno de 10px dentro do body */
+    font-size: 16px; /*aumenta o tamanho da fonte para telas maiores*/
+  }
+}
+
+/*galeria de fotos com duas colunas pra mobile */ 
+@media (min-width: 400px) {
+  .grid-galeria {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 10px;
+  }
+}
+
+@media (min-width: 400px) {
+  .galeria-produtos {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 10px;
+  }
+} 
+
+
+@media (min-width: 768px) {
+  /* Tablet */
+  .grid-galeria {
+    grid-template-columns: repeat(2, 1fr); /* Galeria em 2 colunas */
+  }
+}
+/* Quando a tela for de pelo menos 1024px (ex.: notebooks e desktops), 
+   aplica os estilos abaixo */
+@media (min-width: 1024px) {
+  /* Desktop */
+  .grid-galeria {
+    grid-template-columns: repeat(3, 1fr);/* Galeria em 3 colunas */
+  }
+  .galeria-produtos {
+    grid-template-columns: repeat(3, 1fr); /* Produtos em 3 colunas */
+  
+  }
+}
+
+
+
+
+
+/*img responsiva */ 
+
+img {
+  max-width: 100%; /* A imagem nunca ultrapassa o container */
+  height: auto;    /* Mantém proporção */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*t4 noite aula 12, linha 163 botao*/
+body {
+  font-family: Arial, sans-serif; /* Define a fonte padrão do texto para Arial, ou Sans-serif como alternativa */
+  padding: 20px; /* Espaço interno de 20px ao redor do conteúdo do body */
+  background-color: #fff8f0; /* Cor de fundo levemente off-white */
+  color: #4b3b3b; /* Cor padrão do texto, um tom de marrom acinzentado */
+}
+
+
+form {
+  max-width: 500px; /* Largura máxima de 500px */
+  margin: auto;  /* Centraliza o formulário horizontalmente */
+  padding: 20px; /* Espaço interno */
+  background-color: #fff; /* Fundo branco */
+  border: 1px solid #ddd; /* Borda cinza clara */
+  border-radius: 8px; /* Cantos arredondados */
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+  font-weight: bold; /* Texto em negrito */
+  color: #333; /* Cor escura */
+}
+
+input,
+textarea {
+  width: 100%; /* Ocupam toda a largura disponível */
+  padding: 8px; /* Espaço interno */
+  border: 1px solid #aaa; /* Borda cinza */
+  border-radius: 4px; /* Cantos arredondados */
+  box-sizing: border-box; /* Inclui padding e borda no cálculo de largura */
+  margin-bottom: 10px; /* Espaço abaixo */
+}

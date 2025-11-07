@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--diz ao navegador para usar a largura do dispositivo q ele esta usando, sem isso aqui o site fica peqno no cel-->
+    <link rel="stylesheet" href="style.css">
+    <title>Padaria do Bairro</title>
+</head>
+<body class="grid-container">
+    
+    <header class="header">
+    <h1>Padaria do Bairro</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" id="cont">Início</a></li>
+        <li><a href="formulario-cadastro.html" target="_blank" id="cont">Cadastro</a></li> <!--aula16 botando id no nav pra ter o hover ao passar o mouse-->
+        <li><a href="form-avaliativo.html" target="_blank" id="cont">Avaliação</a></li>
+        <li><a href="feedback.html" target="_blank" id="cont">Feedback</a></li>
+        <li><a href="pedido.html" target="_blank" id="cont">Pedidos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <section id="info-padaria">
+  <h2>Sobre a Padaria</h2>       <!--aula24 (js)-->
+  <p id="dadosPadaria"></p>
+</section>
+
+<section id="boas-vindas">       <!--aula 24(js)-->
+  <h2>👋 Boas-vindas</h2>
+  <input type="text" id="nomeCliente" placeholder="Digite seu nome">
+  <button id="entrar">Entrar</button>
+  <p id="mensagem"></p>
+</section>
+
+
+  <section id="home" class="home">
+    <h2>Bem-vindo!</h2>
+    <p>Temos muitas novidades para você.</p>
+    <ul>
+      <li>Pão Francês</li>
+      <li>Bolo de Chocolate</li>
+      <li>Sonho de Creme</li>
+      <li>Pão Doce</li>
+      <li>Café Expresso</li>
+      <li>Misto Quente</li>
+    </ul>
+  </section>
+
+  <section class="caixa-pai receita">           <!--aula 16, adc receita com relative e absolute-->
+  <section class="caixa-filho">
+    <h3>🍞 Receita de Pães</h3>
+    <p><strong>Pão Caseiro</strong></p>
+    <p>Farinha, água, fermento e carinho da padaria ❤️</p>
+  </section>
+</section>
+
+<!-- aula 18 PRODUTOS por OUTRO JEITO TAMBEM QUE PODERIA FAZER COM OS PRODUTOS-->
+  <section id="produtos" class="produtos">
+    <h2>Produtos</h2>
+    <section class="galeria-produtos">
+      <section class="item">🥖 Pão Francês - R$ 0,50</section>
+      <section class="item">🍫 Bolo de Chocolate - R$ 15,00</section>
+      <section class="item">🍩 Sonho de Creme - R$ 5,00</section>
+      <section class="item">🍯 Pão Doce - R$ 2,00</section>
+      <section class="item">☕ Café Expresso - R$ 4,00</section>
+      <section class="item">🥪 Misto Quente - R$ 5,00</section>
+      </section>
+  </section>
+  
+
+
+ <!-- DEPOIMENTOS AULA 18 EM FLEXBOX -->
+  <section id="depoimentos" class="depoimentos">
+    <h2>O que dizem nossos clientes</h2>
+    <section class="cards">
+      <section class="card">“O melhor pão quentinho do bairro!” <section class="stars"><br>★★★★★</section><br><b>- Pedro Soares</b></section>
+      <section class="card">“Atendimento maravilhoso, sempre volto.” <section class="stars"><br>★★★★★</section><br><b>- Ana Cristina</b></section>
+      <section class="card">“Doces incríveis, recomendo o sonho de creme.” <section class="stars"><br>★★★★★</section><br><b>- Carla Cruz</b></section>
+      </section>
+  </section>
+ 
+    
+
+  <section id="produtos" class="produtos">         <!--AULA 14 PRATICA, ADC BOTOES COMPRAR NOS PRODUTOS E SAIBA MAIS TB e adc botao nos forms de reset e voltar pagina index-->
+    <h2>Produtos</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Ação</th>
+          <th>Informações</th> <!-- Nova coluna -->
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pão Francês</td>
+          <td>R$ 0,50</td>
+          <td><button class="comprar" data-produto="Pão Francês" data-preco="0.50">Comprar</button></td>
+          <td><button class="saiba-mais" onclick="alert('Pão Francês, feito na hora pro cliente')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+          <td>Bolo de Chocolate</td>
+          <td>R$ 15,00</td>
+          <td><button class="comprar" data-produto="Bolo de Chocolate" data-preco="15.00">Comprar</button></td>
+          <td><button class="saiba-mais" onclick="alert('Bolo fofinho com cobertura de chocolate cremoso')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+          <td>Sonho de Creme</td>
+          <td>R$ 5,00</td>
+          <td><button class="comprar" data-produto="Sonho de Creme" data-preco="5.00">Comprar</button></td>
+          <td><button class="saiba-mais" onclick="alert('Massa macia e recheio cremoso, polvilhado com açúcar de confeiteiro.')">Saiba Mais</button></td>
+          
+        </tr>
+        <tr>
+            <td>Pão Doce</td>
+            <td>R$ 2,00</td>
+            <td><button class="comprar" data-produto="Pão Doce" data-preco="2.00">Comprar</button></td>
+            <td><button class="saiba-mais" onclick="alert('Pão leve e adocicado, ótimo para um lanche da tarde.')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+            <td>Café Expresso</td>
+            <td>R$ 4,00</td>
+            <td><button class="comprar" data-produto="Café Expresso" data-preco="4.00">Comprar</button></td>
+            <td><button class="saiba-mais" onclick="alert('Café encorpado e aromático, preparado na hora para você.')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+            <td>Misto Quente</td>
+            <td>R$ 5,00</td>
+            <td><button class="comprar" data-produto="Misto Quente" data-preco="5.00">Comprar</button></td>
+            <td><button class="saiba-mais" onclick="alert('Sanduíche de presunto e queijo na chapa, crocante e saboroso.')">Saiba Mais</button></td>
+        </tr>
+      </tbody>
+    </table>
+</section>
+
+
+<section id="carrinho">
+  <h2>🛒 Seu Carrinho</h2>          <!--aula24(js)-->
+  <ul id="listaCarrinho"></ul>
+  <p><strong>Total:</strong> R$ <span id="totalCarrinho">0.00</span></p>
+  <!--O <span> não tem significado semântico (ou seja, não muda o sentido do texto).
+    Serve apenas como “marcador” para estilização ou scripts-->
+</section>
+
+
+<!-- Botão para remover todos os itens -->
+<button id="removerTodos">🗑️ Limpar Carrinho</button>
+
+<!--aula 24, adc calculadora de itens-->
+<section id="padaria">
+  <h2>🥐 Calculadora de Itens da Padaria</h2>
+
+  <!-- Pão -->
+  <div>
+    <label>Quantidade de Pães:
+      <input type="number" id="qtdPao" value="0">
+    </label>
+    <button onclick="calcularItem('Pão', 0.50, 'qtdPao', 'resPao')">Calcular</button>
+    <p id="resPao"></p>
+  </div>
+  <hr>
+
+  <!-- Bolo de Chocolate -->
+  <div>
+    <label>Quantidade de Bolos de Chocolate:
+      <input type="number" id="qtdBolo" value="0">
+    </label>
+    <button onclick="calcularItem('Bolo de Chocolate', 15.00, 'qtdBolo', 'resBolo')">Calcular</button>
+    <p id="resBolo"></p>
+  </div>
+  <hr>
+
+  <!-- Sonho de Creme -->
+  <div>
+    <label>Quantidade de Sonhos de Creme:
+      <input type="number" id="qtdSonho" value="0">
+    </label>
+    <button onclick="calcularItem('Sonho de Creme', 5.00, 'qtdSonho', 'resSonho')">Calcular</button>
+    <p id="resSonho"></p>
+  </div>
+  <hr>
+
+  <!-- Pão Doce -->
+  <div>
+    <label>Quantidade de Pães Doces:
+      <input type="number" id="qtdPaoDoce" value="0">
+    </label>
+    <button onclick="calcularItem('Pão Doce', 3.00, 'qtdPaoDoce', 'resPaoDoce')">Calcular</button>
+    <p id="resPaoDoce"></p>
+  </div>
+  <hr>
+
+  <!-- Café Expresso -->
+  <div>
+    <label>Quantidade de Cafés Expressos:
+      <input type="number" id="qtdCafe" value="0">
+    </label>
+    <button onclick="calcularItem('Café Expresso', 4.00, 'qtdCafe', 'resCafe')">Calcular</button>
+    <p id="resCafe"></p>
+  </div>
+  <hr>
+
+  <!-- Misto Quente -->
+  <div>
+    <label>Quantidade de Misto Quente:
+      <input type="number" id="qtdMisto" value="0">
+    </label>
+    <button onclick="calcularItem('Misto Quente', 7.00, 'qtdMisto', 'resMisto')">Calcular</button>
+    <p id="resMisto"></p>
+  </div>
+</section>
+
+
+
+<section>
+    <h2>Galeria</h2>
+    <section class="grid-galeria">     <!--aqui tem um pouco da aula 18, GRID-->
+    <img class="galeria" src="images/pao-frances.jpg" alt="Pão Francês" >
+    <img class="galeria" src="images/bolo-choc.jpg" alt="Bolo de Chocolate" >
+    <img  class="galeria"src="images/sonho-de-creme.jpg" alt="sonho de creme">
+    <img class="galeria" src="images/pao-doce.jpg" alt="pao doce">
+    <img class="galeria" src="images/cafe-expresso.jpg" alt="cafe expresso">
+    <img  class="galeria" src="images/misto-quente.jpg" alt="misto quente">
+    </section>
+  </section>
+
+  <section class="horario">
+    <h2>Horario de Funcionamento</h2>
+    <table>
+        <tr>
+            <th>Segunda a sexta</th>
+            <td>06h as 19h</td>
+        </tr>
+        <tr>
+            <th>Sábado</th>
+            <td>06h as 18h</td>
+        </tr>
+        <tr>
+            <th>Domingo</th>
+            <td>07h as 12h</td>
+        </tr>
+        <tr>
+            <th>Feriado</th>
+            <td>08h as 14h</td>
+        </tr>
+    </table>
+    <br><br>
+
+    <!--Aula 16 (botao whatsapp)-->
+    <a href="https://wa.me/5521965606229?text=Ola, vim através do site" target="_blank" class="btn-whatsapp"><img src="images/whatsappicon.png" alt=""> </a>
+    <br><br>
+
+    <button id="btnTopo">Voltar ao topo</button>
+    <br><br>
+  <footer class="footer">
+    <!--<a href="mailto:devpatrickf@gmail">Contato</a>-->
+    <p>Contato:padariadobairro@padaria.com.br</p>
+  </footer>
+
+
+
+  
+
+
+ 
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 

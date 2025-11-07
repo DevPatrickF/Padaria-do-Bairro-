@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Formulário de Contato Avaliativo</h1>
+
+    <form id="form-avaliativo">
+       <label for="nome">Nome: </label>
+       <input type="text" id="nome" placeholder="Digite seu nome aqui...." required>
+
+       <label for="email">Email: </label>
+       <input type="email" id="email" placeholder="Digite seu email aqui...." required>
+
+       <label for="telefone">Telefone: </label>
+       <input type="tel" id="telefone" placeholder="Digite seu telefone aqui...." required>
+       
+      
+
+       <label>Assunto*</label>
+            <select id="assunto" name="assunto" required>
+                <option value="">Selecione...</option>
+                <option>Informações gerais</option>
+                <option>Reclamação</option>
+                <option>Sugestão</option>
+                <option>Elogio</option>
+                <option>Pedido especial</option>
+                <option>Outros</option>
+            </select>
+       <br><br>
+
+       <label>Mensagem: </label>
+       <textarea id="mensagem" placeholder="Digite sua mensagem aqui...." minlength="10" rows="5"></textarea>
+       <br><br>
+
+       <button type="submit">Enviar</button>
+       <button type="reset">Limpar</button>
+       <button type="button" onclick="window.location.href='index.html'">Voltar à Página Principal</button>
+    </form>
+
+    <script src="script-form.js"></script>
+</body>
+
+</html>

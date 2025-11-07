@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Formulário de Feedback</h1>
+    <form id="form-feedback">
+        
+       <label for="nome">Nome: </label>
+       <input type="text" id="nome" placeholder="Digite seu nome aqui...." required>
+
+       <label for="email">Email: </label>
+       <input type="email" id="email" placeholder="Digite seu email aqui...." required>
+
+       <label for="telefone">Telefone: </label>
+       <input type="tel" id="telefone" placeholder="Digite seu telefone aqui...." required>
+
+       <label>Produto/Serviço:
+            <select id="select" required>
+                <option value="Pães tradicionais">🥖 Pães tradicionais</option>
+                <option value="Doces e Bolos">🍰 Doces e bolos</option>
+                <option value="Atendimento">👥 Atendimento</option>
+                <option value="Ambiente">🏠 Ambiente</option>
+                <option value="Precos">💲 Preços</option>
+            </select>
+       </label><br>
+
+       <h2>Avaliação: </h2>
+       <section class="avaliacao">
+       <label><input type="radio" name="avaliacao" value="Excelente" required>🌟 Excelente</label>
+       <label><input type="radio" name="avaliacao" value="Bom">👍 Bom</label>
+       <label><input type="radio" name="avaliacao" value="Regular">😐 Regular</label>
+       <label><input type="radio" name="avaliacao" value="Ruim">👎 Ruim</label><br>
+       </section>
+       <label>Comentários: <textarea placeholder="Escreva aqui..." rows="3"></textarea></label><br>
+
+       <section class="termos">
+       <label><input type="checkbox">👍 Recomendaria?</label>
+       <label><input type="checkbox">📰 Autoriza publicação?</label>
+       </section>
+       <br>
+
+       <button type="submit">Enviar</button>
+       <button type="reset">Limpar</button>
+       <button type="button" onclick="window.location.href='index.html'">Voltar à Página Principal</button>  <!--voltar a pagina principal( window.location = mude a URL atual para index.html”)-->
+    </form>
+
+
+    <script src="script-form.js"></script>
+</body>
+
+</html>

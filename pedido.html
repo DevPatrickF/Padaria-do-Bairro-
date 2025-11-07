@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido Especial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Formulário de Pedidos Especiais</h1>
+
+    <form id="pedidos">
+       <label for="nome">Nome: </label>
+       <input type="text" id="nome" placeholder="Digite seu nome aqui...." required>
+
+       <label for="email">Email: </label>
+       <input type="email" id="email" placeholder="Digite seu email aqui...." required>
+
+       <label for="telefone">Telefone: </label>
+       <input type="tel" id="telefone" placeholder="Digite seu telefone aqui...." required>
+
+       <label for="endereco">Endereço: </label>
+       <input type="text" id="endereco" placeholder="Digite seu endereço aqui...">
+
+       <!-- Seção 2: Detalhes do Pedido -->
+       <h2>Detalhes do Pedido</h2>
+
+      <section class="detalhes-pedidos">
+       <label><input type="radio" name="tipo" value="Pão Francês" required> Pão Francês <br><br>R$0,50(un)</label><br>
+       <label><input type="radio" name="tipo" value="Bolo de Chocolate"> Bolo de Chocolate <br><br> R$15,00</label><br>
+       <label><input type="radio" name="tipo" value="Sonho de Creme"> Sonho de Creme <br> R$5,00</label><br>
+       <label><input type="radio" name="tipo" value="Pão Doce"> Pão Doce <br><br> R$2,00</label><br>
+       <label><input type="radio" name="tipo" value="Café Expresso"> Café Expresso <br><br> R$4,00</label><br>
+       <label><input type="radio" name="tipo" value="Misto Quente"> Misto Quente <br><br> R$5,00</label><br><br>
+      </section>
+
+      
+       <h2>Quantidade</h2>
+       <label>Digite a quantidade que deseja: </label>
+        <input type="number" id="quantidade" name="quantidade" placeholder="Ex: 1, 3, 5, 7, 9....">
+       <br><br>
+
+       <br><br>
+        
+
+
+       <label>Data de entrega: </label>
+            <input type="date" name="data_entrega" required>
+       <br><br>
+
+       <!-- Seção 3: Informações Adicionais -->
+       <h2>Informações Adicionais</h2>
+
+       <label>Observações especiais: </label>
+          <textarea name="observacoes"></textarea>
+       <br><br>
+
+       
+
+       <button type="submit" id="enviar-pedidos">Enviar Pedido</button>
+       <button type="reset">Limpar</button>
+       <button type="button" onclick="window.location.href='index.html'">Voltar à Página Principal</button>
+    </form>
+
+    <script src="script-form.js"></script>
+    
+</body>
+
+</html>
